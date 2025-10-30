@@ -4,52 +4,49 @@ import Link from 'next/link';
 const menuList=[
     {
         id:1,
-        name:"Home",
+        name:"Feed",
         link:"/",
         icon:"home.svg",
     },
-    {
-        id:2,
-        name:"Explore",
-        link:"/",
-        icon:"explore.svg",
-    },
+    // {
+    //     id:2,
+    //     name:"Explore",
+    //     link:"/",
+    //     icon:"explore.svg",
+    // },
     {
         id:3,
         name:"Clubs & Communities",
-        link:"/clubs.html",
+        link:"/clubs",
         icon:"community.svg",
         
     },
+  
+   
     {
         id:4,
-        name:"Notifications",
-        link:"/",
-        icon:"notification.svg",
-    },
-    {
-        id:5,
-        name:"Messeges",
-        link:"/chatbox.html",
-        icon:"message.svg",
-    },
-    {
-        id:6,
         name:"Team up",
-        link:"/",
+        link:"/teammatefinder",
         icon:"explore.svg",
     },
 
+     {
+        id:5,
+        name:"Chats",
+        link:"/chatbox",
+        icon:"message.svg",
+    },
+
     {
-        id:8,
+        id:6,
         name:"Profile",
-        link:"/",
+        link:"/profile",
         icon:"profile.svg",
     },
     {
-        id:9,
+        id:7,
         name:"More",
-        link:"/",
+        link:"/more",
         icon:"more.svg",
     },
 ]
@@ -90,12 +87,7 @@ const LeftBar =() =>{
                         
 
                     ))}
-                        <Link href="/" className='bg-Accent_col rounded-full w-12 h-12 flex item-center justify-center xxl:hidden'>
-                        <Image src="icons/post.svg" alt='new post' width={24} height={24}/>
-                        </Link>
-                        <Link href="/" className='hidden xxl:block bg-Accent_col rounded-full font-bold text-center px-4 py-5 w-1/3'>
-                        Post
-                        </Link>
+
 
                     
                 </div>

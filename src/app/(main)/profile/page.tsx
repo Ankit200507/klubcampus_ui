@@ -1,9 +1,12 @@
 import Link from "next/link"
 import Image from "next/image"
 import Feed from "@/components/Feed"
+import RightBar from '@/components/RightBar'
+import ChatGroups from '@/components/ChatGroups'    
 const UserPage= () => {
   return(
-    <div className="">
+<div className="flex">
+        <div className="flex flex-col max-w-2xl flex-1 mr-10 lg:min-w-[650px] ">
         {/* PROFILE TITLE */}
         <div className="flex items-center gap-8 sticky top-0 backdrop-blur-md p-4 z-10 bg-bg_Dark">
             <Link href="/"><Image src="/icons/back.svg" alt="back" width={24} height={24}/></Link>
@@ -124,7 +127,7 @@ const UserPage= () => {
                 
         </div>
 
-        <div className="">
+        <div className=""> 
             <div className="p-4 ">
                 <span className="font-bold border-b-[4px] border-Accent_col">Posts</span>
                 <Feed/>
@@ -134,6 +137,14 @@ const UserPage= () => {
         
 
     </div>
+    <div className='hidden vxl:flex md:ml-8 lg:ml-0  xl:w-64 flex-col  sticky top-0 pt-4 gap-4 '>
+        <ChatGroups />
+    </div>
+    <div className="hidden lg:flex ml-4 md:ml-8  flex-1">
+              <RightBar />
+    </div>
+</div>
   )
+  
 }
 export default UserPage
